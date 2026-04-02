@@ -1,0 +1,33 @@
+.content {
+    width: 350px;
+    height: 200px;
+    box-shadow: 0 10px 20px blueviolet;
+    margin: 0 auto;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: column;
+}
+
+#timer{
+    font-size: 20px;
+    font-weight: 900px;
+}
+#time {
+    font: none;
+    width: 80px;
+    height: 32px;
+    font-size: 20px;
+    border-radius: 8px;
+    background-color: blueviolet;
+    color: white;
+    cursor: pointer;
+    transform: all 0.3s ease;
+}
+.btns button:hover{
+    background-color: darkorchid;
+}
+.btns button:disabled{
+    background-color: #ccc;
+    cursor: not-allowed;
+}
